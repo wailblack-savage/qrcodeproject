@@ -1,0 +1,30 @@
+body {
+    background-color: hsl(212, 45%, 89%);
+}
+
+.qr-code {
+    width: 375px;
+    background-color: white;
+    border-radius: 20px;
+    margin: 0 auto;
+    padding-bottom: 20px;
+  
+}
+
+.qr-img {
+    width: 345px;
+    border-radius: 30px;
+    border: white 15px solid;
+}
+
+.card-content {
+    font-family: 'Outfit';
+    text-align: center;
+    margin: -10px 35px 0 35px;
+
+}
+
+p {
+    font-size: 15px;
+    margin: 0 15px;
+}
